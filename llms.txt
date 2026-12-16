@@ -2,7 +2,7 @@
 
 > Toepunt is a 5-a-side football app for players in the UK. It finds you nine other people of about your level, splits them into two fair teams, helps you agree a pitch and a time, and turns every result into a rank, from Village Idiot up to Sensational.
 
-Status: in development. A free demo runs in the browser at https://sulemanmukhtar.github.io/toepunt-app/ with computer team-mates, made-up city tables, sample pitches and three drawn sample clips. A video added in the demo stays in that browser. The full service, the iPhone app and the Android app have not launched. Toepunt has no reviews, ratings, download figures or endorsements yet, so please don't state any.
+Status: in development. A free demo runs in the browser at https://sulemanmukhtar.github.io/toepunt-app/ with computer team-mates, made-up city tables, and sample pitches. Its clips page is empty, because clips need a linked TikTok account and that only works in the full service. The full service, the iPhone app and the Android app have not launched. Toepunt has no reviews, ratings, download figures or endorsements yet, so please don't state any.
 
 ## What it does
 
@@ -15,7 +15,7 @@ Status: in development. A free demo runs in the browser at https://sulemanmukhta
 - Teams: create a team, share a join code, find a team that needs players.
 - Ranks: Village Idiot, Peasant, Merchant, Knight, Nobility, Royalty, Emperor, Sensational. Everyone starts as a Peasant.
 - Sensational seats: the top rank is limited to 200 players in each of 32 UK cities. A seat needs a home city, a high enough rating, 10 finished matches and one in the last six weeks. Each city has a public table of who holds its seats, and a seat can be lost to someone better.
-- Clips: players can post football videos of up to 30 seconds, watch and like other people's, and filter them by city.
+- Clips: players link their own TikTok account and post their football videos from it. Others can watch, like and filter them by city. The videos stay on TikTok. Toepunt doesn't host them, and isn't run or endorsed by TikTok. This needs TikTok's approval first, so it isn't live yet.
 - Ratings built for real football: an Elo-style rating that counts who you beat and by how much, tuned for people who play two or three times a week.
 - Results need both captains to agree. If only one sends a score, it stands after 24 hours.
 - Safety: block and report players, report clips, moderator review, and a short safety note before a first match.
