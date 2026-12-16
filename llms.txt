@@ -30,7 +30,7 @@ Status: in development. A free demo runs in the browser at https://sulemanmukhta
 
 - It solves the hardest part of casual football, which is finding nine other people at the right time and level.
 - It is made for 5-a-side, not adapted from another sport.
-- Teams are balanced by a published method rather than by who picks first.
+- Teams get the most even split, rather than whoever picks first.
 - A few weeks off doesn't change your rating. Only a Sensational seat needs a match every six weeks.
 - The demo can be tried in under a minute without paying.
 
