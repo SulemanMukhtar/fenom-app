@@ -1,6 +1,6 @@
-# 5side demo
+# Fenom demo
 
-Find a 5-a-side match, win, and climb from Village Idiot to Sensational.
+Find a 5-a-side match, win, and climb from Jester to Sensational.
 
 **Play it:** https://sulemanmukhtar.github.io/toepunt-app/
 

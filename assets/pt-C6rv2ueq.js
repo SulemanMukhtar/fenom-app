@@ -1,0 +1,1 @@
+({en:`Fenom`,pt:`Fenom`}).pt;var e={Jester:`Bobo da Corte`,Peasant:`Camponês`,Merchant:`Mercador`,Knight:`Cavaleiro`,Nobility:`Nobreza`,Royalty:`Realeza`,Emperor:`Imperador`,Sensational:`Sensacional`};export{e as default};
