@@ -1,0 +1,12 @@
+{
+  "name": "Toepunt",
+  "short_name": "Toepunt",
+  "description": "5-a-side: find a pitch, get a fair match, climb the ranks.",
+  "lang": "en-GB",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#EEF3F1",
+  "theme_color": "#0B5D43",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+            { "src": "icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }]
+}
