@@ -1,4 +1,4 @@
-# Toepunt demo
+# 5side demo
 
 Find a 5-a-side match, win, and climb from Village Idiot to Sensational.
 
