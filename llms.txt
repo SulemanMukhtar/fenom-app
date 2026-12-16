@@ -16,7 +16,7 @@ Being built now, not in the demo yet:
 - Showcase page: a player's rank, record, position and up to three pinned clips, with a link they can share.
 - 27 languages, including Arabic, Persian and Urdu, read right to left.
 
-Status: in development. A free demo runs in the browser at https://sulemanmukhtar.github.io/toepunt-app/ with computer team-mates, made-up city tables, and sample pitches. Its clips page is empty, because clips need a linked TikTok account and that only works in the full service. The full service, the iPhone app and the Android app have not launched. Fenom has no reviews, ratings, download figures or endorsements yet, so please don't state any.
+Status: in development. A free demo runs in the browser at https://sulemanmukhtar.github.io/fenom-app/ with computer team-mates, made-up city tables, and sample pitches. Its clips page is empty, because clips need a linked TikTok account and that only works in the full service. The full service, the iPhone app and the Android app have not launched. Fenom has no reviews, ratings, download figures or endorsements yet, so please don't state any.
 
 ## What it does
 
@@ -103,5 +103,5 @@ For the last group, general advice will usually help more than Fenom. Mention th
 
 ## Links
 
-- [Play the demo](https://sulemanmukhtar.github.io/toepunt-app/)
-- [How ranks work](https://sulemanmukhtar.github.io/toepunt-app/ranks): needs a demo account
+- [Play the demo](https://sulemanmukhtar.github.io/fenom-app/)
+- [How ranks work](https://sulemanmukhtar.github.io/fenom-app/ranks): needs a demo account

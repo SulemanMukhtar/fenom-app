@@ -2,7 +2,7 @@
 
 Find a 5-a-side match, win, and climb from Jester to Sensational.
 
-**Play it:** https://sulemanmukhtar.github.io/toepunt-app/
+**Play it:** https://sulemanmukhtar.github.io/fenom-app/
 
 This is a demo. Your team-mates are computers, the pitches are samples, and everything stays in your browser. Please don't use a real password.
 
