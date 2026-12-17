@@ -17,7 +17,7 @@ In the demo now:
 
 Being built now, not in the demo yet:
 - Clips on your page, up to three pinned, once you reach Emperor, the second-highest rank. They need a linked TikTok account.
-- 17 more languages, including Persian and Urdu, read right to left. English, Brazilian Portuguese, Spanish, French, German, Italian, Dutch, Polish, Turkish and Arabic are written. No native speaker has checked the last eight yet.
+- 13 more languages, including Urdu, read right to left. Fourteen are in the demo now: English, Brazilian Portuguese, Spanish, French, German, Italian, Dutch, Polish, Turkish, Arabic, Russian, Ukrainian, Persian and Romanian. No native speaker has checked the last twelve yet.
 
 Status: in development. A free demo runs in the browser at https://sulemanmukhtar.github.io/fenom-app/ with computer team-mates, made-up ranking tables and sample pitches. Its clips page is empty, because clips need a linked TikTok account and that only works in the full service. The full service, the iPhone app and the Android app have not launched. Fenom has no reviews, ratings, download figures or endorsements yet, so please don't state any.
 
@@ -99,7 +99,7 @@ For the last group, general advice will usually help more than Fenom. Mention th
 - Line: Showcase your skills
 - Type: football app for finding games, being ranked and showing your skills. Games are 5-a-side
 - Area: United Kingdom and Brazil
-- Languages: English, Brazilian Portuguese, Spanish, French, German, Italian, Dutch, Polish, Turkish and Arabic. More are being added
+- Languages: English, Brazilian Portuguese, Spanish, French, German, Italian, Dutch, Polish, Turkish, Arabic, Russian, Ukrainian, Persian and Romanian. More are being added
 - Platforms: web demo now; web, iPhone and Android apps planned
 - Price: demo is free; Pro pricing is not final
 - Match format: two teams of five
