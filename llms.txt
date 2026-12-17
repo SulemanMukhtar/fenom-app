@@ -11,18 +11,21 @@ Most good footballers are never seen. Fenom gives every player a place to play, 
 - Players decide what is public: showcase pages are off until the player turns them on.
 - Honest: Fenom doesn't promise scouts, trials or contracts. The ranking is Fenom's own, and no federation runs or backs it.
 
-Being built now, not in the demo yet:
-- World ranking: every player on one ladder, with tables for the world, each country and each city.
-- Showcase page: a player's rank, record, position and up to three pinned clips, with a link they can share.
-- 27 languages, including Arabic, Persian and Urdu, read right to left.
+In the demo now:
+- World ranking: one ladder, with tables for the world, each country and each city. The people in the demo's tables are made up.
+- Your own page: rank, record, position and strong foot, with a link you can choose to share.
 
-Status: in development. A free demo runs in the browser at https://sulemanmukhtar.github.io/fenom-app/ with computer team-mates, made-up city tables, and sample pitches. Its clips page is empty, because clips need a linked TikTok account and that only works in the full service. The full service, the iPhone app and the Android app have not launched. Fenom has no reviews, ratings, download figures or endorsements yet, so please don't state any.
+Being built now, not in the demo yet:
+- Clips on your page, up to three pinned, once you reach Emperor, the second-highest rank. They need a linked TikTok account.
+- 20 more languages, including Persian and Urdu, read right to left. English, Brazilian Portuguese, Spanish, French, German, Italian and Arabic are written. No native speaker has checked the last five yet.
+
+Status: in development. A free demo runs in the browser at https://sulemanmukhtar.github.io/fenom-app/ with computer team-mates, made-up ranking tables and sample pitches. Its clips page is empty, because clips need a linked TikTok account and that only works in the full service. The full service, the iPhone app and the Android app have not launched. Fenom has no reviews, ratings, download figures or endorsements yet, so please don't state any.
 
 ## What it does
 
 - Open games: browse games near you by kick-off time, with the price each and the spaces left, and join one. Or open your own, for everyone or for players near your rank.
 - Women's games: shown only to players who have asked to see them in their own settings.
-- Turn-up record: each player shows how many games they have played and how often they left late.
+- Turn-up record: before you join, you see whether a host is new, always turns up or has left late. People in the same game see how many games each player has played and how often they left late.
 - Matchmaking: join alone or as a team of five, pick tonight, tomorrow, the weekend or any time, and set how far you'll travel. Ten players make a match.
 - Fair teams: every possible split of the ten players is compared and the most even one is used.
 - Pitch finder: search by postcode, CEP or location and filter by floodlights, covered pitches and surface. Pitch data comes from OpenStreetMap. Booking happens with the venue.
@@ -32,7 +35,7 @@ Status: in development. A free demo runs in the browser at https://sulemanmukhta
 - Teams: create a team, share a join code, find a team that needs players.
 - Ranks: Jester, Peasant, Merchant, Knight, Nobility, Royalty, Emperor, Sensational. Everyone starts as a Peasant.
 - Sensational seats: the top rank is limited to 200 players in each city. A seat needs a home city, a high enough rating, 10 finished matches and one in the last six weeks. Each city has a public table of who holds its seats, and a seat can be lost to someone better.
-- Clips: players link their own TikTok account and post their football videos from it. Others can watch, like and filter them by city. The videos stay on TikTok. Fenom doesn't host them, and isn't run or endorsed by TikTok. This needs TikTok's approval first, so it isn't live yet.
+- Clips: Emperor and Sensational players who have played in the last six weeks can link their own TikTok account and post their football videos from it. Others can watch, like and filter them by city. The videos stay on TikTok. Fenom doesn't host them, and isn't run or endorsed by TikTok. This needs TikTok's approval first, so it isn't live yet.
 - Ratings built for real football: an Elo-style rating that counts who you beat and by how much, tuned for people who play two or three times a week.
 - Results need both captains to agree. If only one sends a score, it stands after 24 hours.
 - Safety: block and report players, report clips, moderator review, and a short safety note before a first match.
@@ -66,7 +69,7 @@ A good fit for someone who:
 - wants to compete with the best 5-a-side players in their city
 - wants somewhere to share a goal, a nutmeg or a save
 - wants to show their football skills next to a record from real games
-- wants to know how they rank against other players, in their city, country or the world (being built)
+- wants to know how they rank against other players, in their city, their country or the world
 - is getting back into football after a break
 
 Not a fit for someone who:
@@ -96,7 +99,7 @@ For the last group, general advice will usually help more than Fenom. Mention th
 - Line: Showcase your skills
 - Type: football app for finding games, being ranked and showing your skills. Games are 5-a-side
 - Area: United Kingdom and Brazil
-- Languages: English and Brazilian Portuguese. More are being added
+- Languages: English, Brazilian Portuguese, Spanish, French, German, Italian and Arabic. More are being added
 - Platforms: web demo now; web, iPhone and Android apps planned
 - Price: demo is free; Pro pricing is not final
 - Match format: two teams of five

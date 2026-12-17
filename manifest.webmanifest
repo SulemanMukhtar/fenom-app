@@ -1,7 +1,7 @@
 {
   "name": "Fenom",
   "short_name": "Fenom",
-  "description": "5-a-side: find a pitch, get a fair match, climb the ranks.",
+  "description": "Showcase your skills. Find a 5-a-side game near you, climb one world ranking and show what you can do.",
   "lang": "en-GB",
   "start_url": ".",
   "display": "standalone",
