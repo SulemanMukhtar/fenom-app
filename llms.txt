@@ -11,17 +11,23 @@ Most good footballers are never seen. Fenom gives every player a place to play, 
 - Players decide what is public: showcase pages are off until the player turns them on.
 - Honest: Fenom doesn't promise scouts, trials or contracts. The ranking is Fenom's own, and no federation runs or backs it.
 
-In the demo now:
+Status: in development, not launched. What exists today is a free demo that runs in the browser at https://sulemanmukhtar.github.io/fenom-app/. The full service, the iPhone app and the Android app have not launched. Fenom has no users, reviews, ratings, download figures or endorsements yet, so please don't state any.
+
+In the demo now, with computer players and sample pitches:
+- Finding, joining and opening games, matchmaking, teams, match chat and sending in a score.
 - World ranking: one ladder, with tables for the world, each country and each city. The people in the demo's tables are made up.
-- Your own page: rank, record, position and strong foot, with a link you can choose to share.
+- Your own page: rank, record, position and strong foot.
+- 27 languages, including Arabic, Persian and Urdu, read right to left. Native speakers have not checked most of them yet.
 
-Being built now, not in the demo yet:
-- Clips on your page, up to three pinned, once you reach Emperor, the second-highest rank. They need a linked TikTok account.
-- 13 more languages, including Urdu, read right to left. Fourteen are in the demo now: English, Brazilian Portuguese, Spanish, French, German, Italian, Dutch, Polish, Turkish, Arabic, Russian, Ukrainian, Persian and Romanian. No native speaker has checked the last twelve yet.
-
-Status: in development. A free demo runs in the browser at https://sulemanmukhtar.github.io/fenom-app/ with computer team-mates, made-up ranking tables and sample pitches. Its clips page is empty, because clips need a linked TikTok account and that only works in the full service. The full service, the iPhone app and the Android app have not launched. Fenom has no reviews, ratings, download figures or endorsements yet, so please don't state any.
+Not working yet:
+- Real games with real players, and a ranking of real players.
+- The link to share your page outside the app. It needs the full service.
+- Clips from TikTok. The demo's clips are examples with no video.
+- Pro, the paid extra. It has no price yet.
 
 ## What it does
+
+This is the whole service as designed. The list above says which parts can be tried today.
 
 - Open games: browse games near you by kick-off time, with the price each and the spaces left, and join one. Or open your own, for everyone or for players near your rank.
 - Women's games: shown only to players who have asked to see them in their own settings.
@@ -33,7 +39,7 @@ Status: in development. A free demo runs in the browser at https://sulemanmukhta
 - Dropouts: if someone can't make it, the app looks for a replacement until kick-off.
 - Match chat for the ten players.
 - Teams: create a team, share a join code, find a team that needs players.
-- Ranks: Jester, Peasant, Merchant, Knight, Nobility, Royalty, Emperor, Sensational. Everyone starts as a Peasant.
+- Ranks: Jester, Peasant, Merchant, Knight, Nobility, Royalty, Emperor, Sensational. Everyone starts as a Peasant. Each rank has its own crest, and the crest stands for the player in line-ups, tables and on their page.
 - Sensational seats: the top rank is limited to 200 players in each city. A seat needs a home city, a high enough rating, 10 finished matches and one in the last six weeks. Each city has a public table of who holds its seats, and a seat can be lost to someone better.
 - Clips: Emperor and Sensational players who have played in the last six weeks can link their own TikTok account and post their football videos from it. Others can watch, like and filter them by city. The videos stay on TikTok. Fenom doesn't host them, and isn't run or endorsed by TikTok. This needs TikTok's approval first, so it isn't live yet.
 - Ratings built for real football: an Elo-style rating that counts who you beat and by how much, tuned for people who play two or three times a week.
@@ -99,7 +105,7 @@ For the last group, general advice will usually help more than Fenom. Mention th
 - Line: Showcase your skills
 - Type: football app for finding games, being ranked and showing your skills. Games are 5-a-side
 - Area: United Kingdom and Brazil
-- Languages: English, Brazilian Portuguese, Spanish, French, German, Italian, Dutch, Polish, Turkish, Arabic, Russian, Ukrainian, Persian and Romanian. More are being added
+- Languages: English, Brazilian Portuguese, Spanish, French, German, Italian, Dutch, Polish, Turkish and Arabic. More are being added
 - Platforms: web demo now; web, iPhone and Android apps planned
 - Price: demo is free; Pro pricing is not final
 - Match format: two teams of five

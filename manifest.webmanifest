@@ -5,17 +5,17 @@
   "lang": "en-GB",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#0E0B16",
-  "theme_color": "#0E0B16",
+  "background_color": "#131715",
+  "theme_color": "#131715",
   "icons": [
     {
-      "src": "fenom-icon.svg",
+      "src": "crest-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "fenom-icon-maskable.svg",
+      "src": "crest-icon-maskable.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "maskable"

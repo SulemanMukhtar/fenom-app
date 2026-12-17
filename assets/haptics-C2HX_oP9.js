@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-tzKp_p_5.js","assets/dist-CUVMw7jW.js","assets/definitions-CEWMPoWI.js"])))=>i.map(i=>d[i]);
-import{a as e}from"./dist-CUVMw7jW.js";import{t}from"./definitions-CEWMPoWI.js";import{t as n}from"./preload-helper-BJOapEFD.js";var r=e(`Haptics`,{web:()=>n(()=>import(`./web-tzKp_p_5.js`).then(e=>new e.HapticsWeb),__vite__mapDeps([0,1,2]))}),i=()=>{try{r.impact({style:t.Medium}).catch(()=>{})}catch{}};export{i as t};
