@@ -1,1 +1,0 @@
-var e=[`keeper`,`defender`,`midfielder`,`forward`],t=[`left`,`right`,`both`],n={caption:100,perDay:5,pinned:3};export{t as n,e as r,n as t};
