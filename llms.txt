@@ -17,6 +17,7 @@ In the demo now, with computer players and sample pitches:
 - Finding, joining and opening games, matchmaking, teams, match chat and sending in a score.
 - World ranking: one ladder, with tables for the world, each country and each city. The people in the demo's tables are made up.
 - Your own page: rank, record, position and strong foot.
+- Progress: each rank has three steps (III to I), a forecast of how many matches the next ranks may take, and two shields so one bad week doesn't cost a rank.
 - 27 languages, including Arabic, Persian and Urdu, read right to left. Native speakers have not checked most of them yet.
 
 Not working yet:
