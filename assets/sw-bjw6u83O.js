@@ -1,0 +1,1 @@
+var e={"cn-urumqi":`Ürümqi`,"md-chisinau":`Chișinău`,"mx-cancun":`Cancun`,"mx-merida":`Merida`,"mx-mexico-city":`Jiji la Mexico`,"td-n-djamena":`N’Djamena`,"ua-kyiv":`Kiev`};export{e as default};
