@@ -1,0 +1,6 @@
+/* Only what the first moment needs: the ball and its word in the middle, in the colours of web/src/styles.css. The app's own stylesheet is far
+   bigger, so web/vite.config.ts puts it after them, where it no longer holds back the first picture. All of this lets go when React replaces them. */
+body:has(.boot-word) { margin: 0; background: #F4F5F2; color: #555E58; font-family: system-ui, sans-serif; }
+.boot:has(.boot-word) { display: grid; place-content: center; justify-items: center; gap: 16px; min-height: 100dvh; padding: 24px; box-sizing: border-box; }
+.boot-word { margin: 0; min-height: 1.5em; line-height: 1.5; text-align: center; }
+@media (prefers-color-scheme: dark) { body:has(.boot-word) { background: #0E1210; color: #A7B0A9; } }

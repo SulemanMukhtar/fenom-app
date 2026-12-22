@@ -40,7 +40,7 @@ This is the whole service as designed. The list above says which parts can be tr
 - Dropouts: if someone can't make it, the app looks for a replacement until kick-off.
 - Match chat for the ten players.
 - Teams: create a team, share a join code, find a team that needs players.
-- Ranks: Jester, Farmer, Merchant, Knight, Nobility, Royalty, Emperor, Sensational. Everyone starts as a Jester, and the first match makes them a Farmer. Each rank has its own crest, and the crest stands for the player in line-ups, tables and on their page.
+- Ranks: Jester, Farmer, Merchant, Knight, Nobility, Royalty, Emperor, Sensational. Everyone starts as a Jester, and the first match gives them their rank. Each rank has its own crest, and the crest stands for the player in line-ups, tables and on their page.
 - Sensational seats: the top rank is limited to 200 players in each city. A seat needs a home city, a high enough rating, 10 finished matches and one in the last six weeks. Each city has a public table of who holds its seats, and a seat can be lost to someone better.
 - Clips: players ranked Merchant or higher who have played in the last six weeks can link their own TikTok account and post their football videos from it. Others can watch, like and filter them by city. The videos stay on TikTok. Fenom doesn't host them, and isn't run or endorsed by TikTok. This needs TikTok's approval first, so it isn't live yet.
 - Ratings built for real football: an Elo-style rating that counts who you beat and by how much, tuned for people who play two or three times a week.

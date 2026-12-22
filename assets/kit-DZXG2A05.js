@@ -1,1 +1,0 @@
-import{Z as e,g as t,l as n}from"./lang-BoR0VpvR.js";var r=t=>n(e[t.rank].name);function i(e){let i=t(e);return i.rank===null?e.startsWith(`shirt-`)?n(`Shirt {n}`,{n:e.slice(6)}):n(e===`home`?`Home shirt`:e===`away`?`Away shirt`:e===`training`?`Training top`:`Hoodie`):n(`{rank} shirt`,{rank:r(i)})}export{r as n,i as t};
