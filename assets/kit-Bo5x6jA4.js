@@ -1,1 +1,0 @@
-import{l as e,nt as t,v as n}from"./lang-DTBLVnpy.js";var r=n=>e(t[n.rank].name);function i(t){let i=n(t);return i.rank===null?t.startsWith(`shirt-`)?e(`Shirt {n}`,{n:t.slice(6)}):e(t===`home`?`Home shirt`:t===`away`?`Away shirt`:t===`training`?`Training top`:`Hoodie`):e(`{rank} shirt`,{rank:r(i)})}export{r as n,i as t};
