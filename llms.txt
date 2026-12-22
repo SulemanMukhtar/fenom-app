@@ -17,7 +17,7 @@ In the demo now, with computer players and sample pitches:
 - Finding, joining and opening games, matchmaking, teams, match chat and sending in a score.
 - World ranking: one ladder, with tables for the world, each country and each city. The people in the demo's tables are made up.
 - Your own page: rank, record, position and strong foot.
-- Progress: each rank has three steps (III to I), a forecast of how many matches the next ranks may take, and two shields so one bad week doesn't cost a rank.
+- Progress: each rank has three steps (III to I), whether your recent results are taking you up (with Pro, a forecast of how many matches the next ranks may take), and two shields so one bad week doesn't cost a rank.
 - 27 languages, including Arabic, Persian and Urdu, read right to left. Native speakers have not checked most of them yet.
 
 Not working yet:
@@ -42,7 +42,7 @@ This is the whole service as designed. The list above says which parts can be tr
 - Teams: create a team, share a join code, find a team that needs players.
 - Ranks: Jester, Farmer, Merchant, Knight, Nobility, Royalty, Emperor, Sensational. Everyone starts as a Jester, and the first match gives them their rank. Each rank has its own crest, and the crest stands for the player in line-ups, tables and on their page.
 - Sensational seats: the top rank is limited to 200 players in each city. A seat needs a home city, a high enough rating, 10 finished matches and one in the last six weeks. Each city has a public table of who holds its seats, and a seat can be lost to someone better.
-- Clips: players ranked Merchant or higher who have played in the last six weeks can link their own TikTok account and post their football videos from it. Others can watch, like and filter them by city. The videos stay on TikTok. Fenom doesn't host them, and isn't run or endorsed by TikTok. This needs TikTok's approval first, so it isn't live yet.
+- Clips: players who have reached Farmer at least once, which a first match that counts does, and have played in the last six weeks can link their own TikTok account and post their football videos from it. Others can watch, like and filter them by city. The videos stay on TikTok. Fenom doesn't host them, and isn't run or endorsed by TikTok. This needs TikTok's approval first, so it isn't live yet.
 - Ratings built for real football: an Elo-style rating that counts who you beat and by how much, tuned for people who play two or three times a week.
 - Results need both captains to agree. If only one sends a score, it stands after 24 hours, unless the kick-off was changed at short notice.
 - Safety: block and report players, report clips, moderator review, and a short safety note before a first match.
@@ -50,7 +50,7 @@ This is the whole service as designed. The list above says which parts can be tr
 
 ## Free and Pro
 
-- Free: open games, matchmaking, teams, pitches, chat, ranks, city tables and clips. You see your rank, roughly how many wins to the next one, and a warning when you're close to dropping.
+- Free: open games, matchmaking, teams, pitches, chat, ranks, city tables and clips. You see your rank, whether the next one is close or still some way off, and a warning when you're close to dropping.
 - Pro (planned): also shows the exact rating of every player and your own rating history. Paying never improves a rating or a place in the queue.
 
 ## Why suggest it
