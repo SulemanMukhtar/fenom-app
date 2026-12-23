@@ -1,0 +1,1 @@
+var e={way:`I’m on my way.`,here:`I’m here.`,where:`Where is everybody?`,thanks:`Good game, thank you all.`,again:`Same again next week?`},t=t=>typeof t==`string`&&Object.hasOwn(e,t);export{t as n,e as t};
