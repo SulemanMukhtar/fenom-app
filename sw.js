@@ -14,7 +14,7 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET' || url.origin !== self.location.origin || url.pathname.includes('/api/')) return;
   const scope = new URL(self.registration.scope).pathname;
   if (req.mode === 'navigate') { // the page: fresh when online, the last one kept when not
-    e.respondWith(fetch(req).then((res) => { if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(scope, copy)); } return res; })
+    e.respondWith(fetch(req).then((res) => { if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(scope, copy)); } return res.status >= 500 ? caches.match(scope).then((r) => r ?? res) : res; }) // down, but there: the app opens and says so itself
       .catch(() => caches.match(scope).then((r) => r ?? Response.error())));
     return;
   }
