@@ -1,0 +1,1 @@
+var e={way:`I’m on my way.`,here:`I’m here.`,where:`Where is everybody?`,thanks:`Good game, thank you all.`,again:`Same again next week?`},t={free:`Who’s free this week?`,in:`Count me in.`,out:`I can’t make it.`,thanks:e.thanks,again:e.again},n={...e,...t};export{n,t as r,e as t};
