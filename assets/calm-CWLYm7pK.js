@@ -1,0 +1,1 @@
+var e={calm:!1,slow:1},t=()=>e.calm||document.documentElement.dataset.still!==void 0||matchMedia(`(prefers-reduced-motion: reduce)`).matches;export{e as n,t};
